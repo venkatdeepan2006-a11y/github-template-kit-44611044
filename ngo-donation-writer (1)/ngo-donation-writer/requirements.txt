@@ -1,4 +1,0 @@
-streamlit>=1.35
-pandas>=2.0
-groq>=0.9
-python-dotenv>=1.0

@@ -6,6 +6,12 @@ Streamlit app that analyses NGO donation records and writes personalised thank-y
 
 ## Demo
 
+
+
+https://github.com/user-attachments/assets/88c77ec9-930a-4d7f-b341-76d40eb9493c
+
+
+
 <video src="assets/demo.mp4" controls width="100%"></video>
 
 [Open or download the demo video](assets/demo.mp4).
